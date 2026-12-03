@@ -6,9 +6,8 @@ A security-focused online banking MVP built with **React (Vite + TypeScript)**, 
 
 ## Architecture & Swappable Backend Ports
 
-- `backend/app/ports/ledger.py` (`LedgerPort`) &rarr; implemented by `backend/app/adapters/mock_ledger.py` (`SqliteDoubleEntryLedgerAdapter`).
-- `backend/app/ports/payments.py` (`PaymentRailsPort`) &rarr; implemented by `backend/app/adapters/mock_payments.py` (`MockPaymentRailsAdapter`).
-- Replace these adapters in `backend/app/api/deps.py`, `backend/app/api/transfers.py`, and `backend/app/api/billpay.py` to integrate a real core banking ledger or ACH/FedNow payment processor without changing API contracts or UI code.
+<img width="928" height="707" alt="image" src="https://github.com/user-attachments/assets/2a4db708-4ae9-4229-a1aa-0a5b73b52553" />
+
 
 ## Security Controls Implemented
 
